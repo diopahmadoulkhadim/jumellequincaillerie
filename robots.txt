@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jumellequincaillerie.netlify.app/sitemap.xml
